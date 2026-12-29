@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import AudienceAnalytics from "@/components/audience-analytics";
 import MoneywiseSyncProvider from "@/components/providers/moneywise-sync-provider";
 
 const siteUrl = "https://moneywise.nimishraote.com";
@@ -49,6 +50,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
         <MoneywiseSyncProvider />
         {children}
+        <AudienceAnalytics />
       </body>
     </html>
   );
